@@ -16,3 +16,8 @@
     doctype : 문서 내에 그 문서가 특정 문서형식 정의를 따름을 지정
     선언된 페이지의 html버전이 무엇인지를 웹브라우저에 알려주는 역할을 선언
     ex) <!DOCTYPE html>은 html5를 나타낸다.
+This is a normal paragraph:
+
+    This is a code block.
+    
+end code block.
