@@ -23,6 +23,7 @@ ex) <!DOCTYPE html>은 html5를 나타낸다.
 # 2. 바닐라스크립트에서 모듈을 로드해 오는 방법 🔗
 import export 사용방법
 <script type = "module" src="app.js"></script>의 type="module"을 사용한다.
+<br>
 <script type = "module" src="app1.js"></script>
 
 app.js
