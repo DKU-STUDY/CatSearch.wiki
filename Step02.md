@@ -23,9 +23,9 @@ import export 사용방법
 <script type = "module" src="app.js"></script>의 type="module"을 사용한다.
 <script type = "module" src="app1.js"></script>
 
-app.js
-export 변수1 
-export 함수1
+    app.js
+    export 변수1 
+    export 함수1
 
 app1.js
 import {변수1,함수1} from "./app.js"
