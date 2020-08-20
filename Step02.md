@@ -17,6 +17,7 @@ html5 : 차세대 웹표준으로 2014년 출시하여 기존 텍스트/하이�
 doctype : 문서 내에 그 문서가 특정 문서형식 정의를 따름을 지정
 선언된 페이지의 html버전이 무엇인지를 웹브라우저에 알려주는 역할을 선언
 ex) <!DOCTYPE html>은 html5를 나타낸다.
+
 1. 바닐라스크립트에서 모듈을 로드해 오는 방법 🔗
 import export 사용방법
 <script type = "module" src="app.js"></script>의 type="module"을 사용한다.
