@@ -23,10 +23,50 @@ import export 사용방법
 <script type = "module" src="app.js"></script>의 type="module"을 사용한다.
 <script type = "module" src="app1.js"></script>
 
-    app.js
-    export 변수1 
-    export 함수1
+app.js
+export 변수1 
+export 함수1
 
 app1.js
-    import {변수1,함수1} from "./app.js"
+import {변수1,함수1} from "./app.js"
+
+1. head 태그에 쓰인 meta 태그의 프로퍼티name, content ...의 의미
+
+meta태그 : 웹서버와 웹 브라우저간 상호 교환되는 정보를 정의, 디자인 영향x,문서에 대한 정보를 기술하는 태그(기계들이 읽는것)
+1) charset : 해당 html 문서의 문자 인코딩방식 (html5에서 새롭게 추가)
+2) content : name속성이나 http-equiv 속성과 관련된 값 명시
+3) http-equiv : http헤더를 제공
+4) name : 웹 페이지가 나타내는 웹 애플리케이션의 이름을 정의
+
+ex)구글 상위권 노출을 위한 방법
+ <meta name="description" content="">
+
+1. html 에서 <script> 를 어디에다 두면 좋은지 그리고 그 이유
+defer, async, 코드내의 script 태그 위치 등
+브라우저의 동작 방식 
+
+1) html 읽기
+2) html 파싱
+	2.1 css 읽기
+	2.2 css 파싱
+3) dom 트리 생성 (각 요소를 객체로 만들어서 연결)
+	3.1 cssom 트리 생성
+4) render 트리 생성 (dom트리와 cssom 트리를 결합하여 생성)
+5) display 표시 
+
+렌더링 엔진 : 브라우저 화면에 요청된 페이지를 표시하는 것 (html css 파싱)
+브라우저는 서로다른 렌더링 엔진을 사용한다.
+
+자바스크립트 엔진 : js 코드 또는 script 태그에 정의된 자바스크립트 파일을 로드하고 파싱하여 실행한다.
+
+브라우저는 기본적으로 동기적으로 처리
+
+script 태그를 중간에 놓을경우
+1) HTML 요소들이 스크립트 로딩 지연으로 인해 렌더링에 지장 받는 일이 발생하지 않아서  페이지 로딩 시간이 단축된다.
+2) DOM이 완성되지 않은 상태에서 자바스크립트가 DOM을 조작한다면 에러가 발생한다. (querySelector, getelementbyId)
+
+브라우저를 비동기로 표시하는 방법 ( 스크립트 로드에는 같이 html파싱과 같이 진행하나 실행시에는 html파싱 정지)
+1) async : 스크립트가 준비 될 때마다 즉시 실행
+2) defer : HTML 구문 분석이 완료되기 전에 스크립트 다운로드가 완료 되더라도 
+구문 분석이 완료 될 때까지 스크립트는 실행되지 않는다.
 
