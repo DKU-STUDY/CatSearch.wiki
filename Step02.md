@@ -80,7 +80,10 @@ import {변수1,함수1} from "./app.js"
 - [meta viewport(메타 뷰포트 태그) 사용법](https://aboooks.tistory.com/352)
 
 ### meta 태그
-metadata (정보에 대한 정보) 를 제공하는 역할
+- metadata (정보에 대한 정보) 를 제공하는 역할
+- 웹서버와 웹 브라우저간 상호 교환되는 정보를 정의
+- 디자인 영향x
+- 문서에 대한 정보를 기술하는 태그(기계들이 읽는것)
 
 - 검색 엔진, 브라우저에 읽힌다.
 
@@ -117,9 +120,24 @@ http-equiv 속성을 설정하면, name 속성은 사용하지 않음.
    - 문서를 표시하는 웹 어플리케이션 이름
 
 #### content
+name 속성과 http-equiv 와 연관된 값을 준다.
+
+속성값
+- 메타정보에 대한 내용
+
+예시
+`<meta name="keywords" content="HTML, CSS">`
+`<meta http-equiv="content-type" content="text/html; charset=UTF-8">`
+
+#### http-equiv
+- content 속성의 정보/값을 위한 HTTP header 를 제공
+- http 응답 헤더를 모방하기 위해 사용될 수 있음 (?)
+
+- 문자 설정을 위한 meta 태그 변화
+    - HTML 4.01 : `<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    - HTML5 : `<meta charset="UTF-8`>
 
 
-meta태그 : 웹서버와 웹 브라우저간 상호 ㅡ교환되는 정보를 정의, 디자인 영향x,문서에 대한 정보를 기술하는 태그(기계들이 읽는것)
 1) charset : 해당 html 문서의 문자 인코딩방식 (html5에서 새롭게 추가)
 2) content : name속성이나 http-equiv 속성과 관련된 값 명시
 3) http-equiv : http헤더를 제공
