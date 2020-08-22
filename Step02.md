@@ -11,23 +11,20 @@
 ## Reference
 - https://poiemaweb.com/html5-syntax
 
-## 1. html5, 와 html 의 역사
-
-### HTML (HyperText Markup Language)
+## HTML (HyperText Markup Language)
 - 웹페이지 기술을 위한 마크업 언어
 - HTML 태그를 통해 정보 구조화
 - 인터넷에서 볼수있는 문서를 만들때 사용하는 프로그래밍 언어  
 
 ### HTML5
-차세대 웹표준으로 2014년 출시하여 기존 텍스트/하이퍼링크표시에서 다양한  
-어플리케이션까지 표현,제공하도록 진화한 언어
-모든부라우저에서 지원(explorer 8이하 x)
+차세대 웹표준으로, 기존 텍스트/하이퍼링크표시에서 다양한 어플리케이션 까지 표현, 제공하도록 진화한 언어    
+모든브라우저에서 지원. (explorer 8이하 x)
 
 doctype : 문서 내에 그 문서가 특정 문서형식 정의를 따름을 지정
 선언된 페이지의 html버전이 무엇인지를 웹브라우저에 알려주는 역할을 선언
 ex) <!DOCTYPE html>은 html5를 나타낸다.
 
-#### HTML5 에서 추가된 기능들
+### HTML5 에서 추가된 기능들
 1. 멀티미디어
     - 플래시와 같은 플러그인의 도움없이 비디오 및 오디오 기능을 자체적 지원
 2. 그래픽
@@ -44,7 +41,7 @@ ex) <!DOCTYPE html>은 html5를 나타낸다.
     - 검색엔진, 브라우저, 개발자 모두에게 콘텐츠의 의미를 설명 할 수 있다.
 7. CSS3
 
-#### HTML5 형식
+### HTML5 형식
 1. 반드시 `<!DOCTYPE html>` 로 시작하여 문서형식을 HTML5 로 지정한다.
 1. 태그는 대소문자를 구분하지 않으나 W3C 에서는 HTML4 의 경우 소문자를 추천하고 있다.
 1. 컨텐츠를 가질 수 없는 빈 요소. attribute 만 가질 수 있다. `<meta charset="utf-8">`
@@ -57,12 +54,11 @@ ex) <!DOCTYPE html>은 html5를 나타낸다.
     - style : 인라인 스타일 지정
     - tabindex : 사용자가 키보드로 네비게이션 시 이동 순서 지정
     - title : 요소에 관한 제목 지정
+1. 주석 `<-- -->`
 
-
-
-
-  
-
+### HTML 의 역사
+- [reference 읽어보기](https://hyoje420.tistory.com/22)
+![image](https://user-images.githubusercontent.com/31977543/90953955-fc7f5d00-e4aa-11ea-840c-9867d2602e17.png)
 
 
 ## 2. 바닐라스크립트에서 모듈을 로드해 오는 방법 🔗
