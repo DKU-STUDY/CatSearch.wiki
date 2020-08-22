@@ -76,8 +76,32 @@ app1.js
 import {변수1,함수1} from "./app.js"
 
 ## 3. head 태그에 쓰인 meta 태그의 프로퍼티name, content ...의 의미
+- [meta 태그 사용법](https://aboooks.tistory.com/339)
+- [meta viewport(메타 뷰포트 태그) 사용법](https://aboooks.tistory.com/352)
 
-meta태그 : 웹서버와 웹 브라우저간 상호 교환되는 정보를 정의, 디자인 영향x,문서에 대한 정보를 기술하는 태그(기계들이 읽는것)
+### meta 태그
+metadata (정보에 대한 정보) 를 제공하는 역할
+
+- 검색 엔진, 브라우저에 읽힌다.
+
+#### Metadata
+- 사이트자체에 대한 정보
+- 저작자, 문서의 언어
+
+#### 예시
+- 검색 엔진을 위한 키워드
+   `<meta name="keywords' content="HTML, CSS, JavaScript">`
+- 사이트에 대한 설명
+   `<meta name="description" content="html css 자바스크립트 강좌">`
+- 사이트 저작자 표시
+   `<meta name="author" content="지구별에">`
+
+### meta 태그의 속성
+#### name
+
+
+
+meta태그 : 웹서버와 웹 브라우저간 상호 ㅡ교환되는 정보를 정의, 디자인 영향x,문서에 대한 정보를 기술하는 태그(기계들이 읽는것)
 1) charset : 해당 html 문서의 문자 인코딩방식 (html5에서 새롭게 추가)
 2) content : name속성이나 http-equiv 속성과 관련된 값 명시
 3) http-equiv : http헤더를 제공
