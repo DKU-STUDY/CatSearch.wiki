@@ -50,6 +50,14 @@ ex) <!DOCTYPE html>은 html5를 나타낸다.
 1. 컨텐츠를 가질 수 없는 빈 요소. attribute 만 가질 수 있다. `<meta charset="utf-8">`
     - br, hr, img, input, link, meta
 1. 글로벌 attribute
+    - 모든 HTML 요소가 대체로 공통으로 사용할 수 있는 attribute
+    - id, class
+    - hidden : css 의 hidden 과는 다르게 의미상으로 브라우저에 노출되지 않게 한다.
+    - lang : 지정된 요소의 언어를 지정. 검색엔진의 크롤링 시 웹페이지의 언어를 인식할 수 있게 한다.
+    - style : 인라인 스타일 지정
+    - tabindex : 사용자가 키보드로 네비게이션 시 이동 순서 지정
+    - title : 요소에 관한 제목 지정
+
 
 
 
